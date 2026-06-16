@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+/* ============================================================
+   Estilos propios (lo que en el HTML viejo estaba en <style>).
+   Tailwind se encarga del resto con las clases en el JSX.
+   ============================================================ */
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Parpadeo del cartel "EN VIVO" */
+@keyframes parpadeo {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+.en-vivo {
+  animation: parpadeo 1.2s infinite;
+}
+
+/* Fondo tipo cancha con degradados */
+.cancha {
+  background:
+    radial-gradient(circle at 50% 0%, rgba(34, 197, 94, 0.15), transparent 60%),
+    linear-gradient(160deg, #064e3b 0%, #0f172a 45%, #1e1b4b 100%);
+}

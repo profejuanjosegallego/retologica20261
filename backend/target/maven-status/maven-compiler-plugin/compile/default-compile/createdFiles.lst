@@ -1,0 +1,7 @@
+com\mundial\marcadores\modelo\Partido.class
+com\mundial\marcadores\modelo\EstadisticasMundial.class
+com\mundial\marcadores\controlador\PartidoControlador.class
+com\mundial\marcadores\modelo\PosicionTabla.class
+com\mundial\marcadores\MarcadoresApplication.class
+com\mundial\marcadores\repositorio\PartidoRepositorio.class
+com\mundial\marcadores\servicio\PartidoServicio.class
